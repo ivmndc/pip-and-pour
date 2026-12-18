@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Pip &amp; Pour</title>
+  <meta name="description" content="Espresso, oat lattes, matcha, drip, cardamom buns and a seasonal galette. Order ahead at Pip &amp; Pour.">
+  <meta property="og:title" content="Menu | Pip &amp; Pour">
+  <meta property="og:description" content="Espresso, oat lattes, matcha, drip, cardamom buns and a seasonal galette. Order ahead at Pip &amp; Pour.">
+  <meta name="theme-color" content="#F6EFE6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Fraunces:opsz,wght@9..144,500..700&amp;display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Pip &amp; Pour, home"><img src="assets/logo-mark.svg" alt="" width="45" height="44">Pip &amp; Pour</a>
+    <nav id="nav" popover aria-label="Main">
+      <a href="menu.html" aria-current="page">Menu<img src="assets/drip.webp" alt="" width="200" height="200" loading="lazy"></a>
+      <a href="catering.html">Catering<img src="assets/box.webp" alt="" width="640" height="440" loading="lazy"></a>
+      <a href="visit.html">Visit<img src="assets/dog.webp" alt="" width="630" height="270" loading="lazy"></a>
+      <div class="nav-more">
+        <p class="status" data-status>Mon–Fri 7–3, Sat–Sun 8–2</p>
+        <p>2218 SE Alder St, Portland, OR</p>
+        <a class="btn btn-fill" href="https://squareup.com/" data-demo="square"><span>Order ahead</span></a>
+      </div>
+    </nav>
+    <a class="btn btn-fill header-order" href="https://squareup.com/" data-demo="square"><span>Order<i> ahead</i></span></a>
+    <button class="btn nav-toggle" type="button" popovertarget="nav" aria-label="Navigation"><span><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="bar-top" d="M3 7H21"/><path class="bar-bottom" d="M3 17H21"/></svg></span></button>
+  </header>
+
+  <main id="main">
+    <section class="page-head wrap">
+      <h1>The menu</h1>
+      <div><p class="lead">Short on purpose. Order ahead and we’ll get started before you get here.</p>
+      <p class="actions"><a class="btn btn-fill" href="https://squareup.com/" data-demo="square"><span>Order ahead</span></a></p></div>
+    </section>
+
+    <section class="menu-pour">
+      <div class="wrap menu-grid">
+        <h2>What we pour</h2>
+        <ul class="menu-list">
+          <li><img src="assets/espresso.webp" alt="" width="200" height="200"><div><h3>Espresso</h3><p>Small cup. Does the job.</p></div><span class="price">3.25</span></li>
+          <li><img src="assets/latte.webp" alt="" width="200" height="200"><div><h3>Oat latte</h3><p>Your usual? Thought so.</p></div><span class="price">5</span></li>
+          <li><img src="assets/matcha.webp" alt="" width="200" height="200"><div><h3>Matcha</h3><p>Green, calm, still caffeinated.</p></div><span class="price">5.50</span></li>
+          <li><img src="assets/drip.webp" alt="" width="200" height="200"><div><h3>Drip</h3><p>Just coffee. The good kind of just.</p></div><span class="price">3</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="menu-oven">
+      <div class="wrap menu-grid">
+        <h2>Fresh from the oven</h2>
+        <ul class="menu-list">
+          <li><img src="assets/bun.webp" alt="" width="200" height="200"><div><h3>Cardamom bun</h3><p>Get your own. Nobody really shares these.</p></div><span class="price">4.25</span></li>
+          <li><img src="assets/galette.webp" alt="" width="200" height="200"><div><h3>Seasonal galette</h3><p>Whatever’s good right now, in a crust.</p></div><span class="price">5</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="nudge">
+      <div class="wrap"><h2>Need thirty of those?</h2><a class="btn btn-fill" href="catering.html"><span>See catering</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="assets/logo-mark.svg" alt="" width="45" height="44">Pip &amp; Pour</a>
+        <p>Coffee &amp; bakes. Portland, OR.</p>
+      </div>
+      <address>2218 SE Alder St<br>Portland, OR</address>
+      <p>Mon–Fri 7–3<br>Sat–Sun 8–2</p>
+      <p><a href="mailto:catering@pipandpour.example">catering@pipandpour.example</a><br><a href="https://www.instagram.com/" data-demo="instagram">Instagram</a></p>
+      <p class="concept">Concept project. Pip &amp; Pour is a fictional business.</p>
+    </div>
+  </footer>
+
+  <dialog id="demo" aria-labelledby="demo-title">
+    <h2 id="demo-title">This is where Square opens.</h2>
+    <p id="demo-text">Pip &amp; Pour is a concept project, so there’s no real order page to send you to. No coffee either. Sorry.</p>
+    <form method="dialog"><button class="btn btn-fill"><span>Back to the café</span></button></form>
+  </dialog>
+</body>
+</html>

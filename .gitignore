@@ -1,0 +1,7 @@
+# Earlier illustration set, kept locally only
+archive/
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

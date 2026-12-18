@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit | Pip &amp; Pour</title>
+  <meta name="description" content="2218 SE Alder St, Portland, OR. Open Monday to Friday 7 to 3, weekends 8 to 2. Dogs welcome.">
+  <meta property="og:title" content="Visit | Pip &amp; Pour">
+  <meta property="og:description" content="2218 SE Alder St, Portland, OR. Open Monday to Friday 7 to 3, weekends 8 to 2. Dogs welcome.">
+  <meta name="theme-color" content="#F6EFE6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Fraunces:opsz,wght@9..144,500..700&amp;display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Pip &amp; Pour, home"><img src="assets/logo-mark.svg" alt="" width="45" height="44">Pip &amp; Pour</a>
+    <nav id="nav" popover aria-label="Main">
+      <a href="menu.html">Menu<img src="assets/drip.webp" alt="" width="200" height="200" loading="lazy"></a>
+      <a href="catering.html">Catering<img src="assets/box.webp" alt="" width="640" height="440" loading="lazy"></a>
+      <a href="visit.html" aria-current="page">Visit<img src="assets/dog.webp" alt="" width="630" height="270" loading="lazy"></a>
+      <div class="nav-more">
+        <p class="status" data-status>Mon–Fri 7–3, Sat–Sun 8–2</p>
+        <p>2218 SE Alder St, Portland, OR</p>
+        <a class="btn btn-fill" href="https://squareup.com/" data-demo="square"><span>Order ahead</span></a>
+      </div>
+    </nav>
+    <a class="btn btn-fill header-order" href="https://squareup.com/" data-demo="square"><span>Order<i> ahead</i></span></a>
+    <button class="btn nav-toggle" type="button" popovertarget="nav" aria-label="Navigation"><span><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="bar-top" d="M3 7H21"/><path class="bar-bottom" d="M3 17H21"/></svg></span></button>
+  </header>
+
+  <main id="main">
+    <section class="page-head wrap">
+      <h1>Come say hi</h1>
+      <div><p class="lead">2218 SE Alder St, Portland, OR. Look for the little cup with the sprout.</p>
+      <p class="status" data-status>Mon–Fri 7–3, Sat–Sun 8–2</p></div>
+    </section>
+    <picture>
+      <source media="(min-width: 681px)" srcset="assets/storefront-wide.webp" width="1420" height="600">
+      <img class="front" src="assets/storefront.webp" alt="The Pip &amp; Pour shopfront: two people having coffee at the window table, and a wiener dog by the door next to a water bowl" width="900" height="600">
+    </picture>
+
+    <section class="details">
+      <div class="wrap">
+        <div>
+          <h2>Hours</h2>
+          <table class="hours"><tbody>
+            <tr data-day="1"><th scope="row">Monday</th><td>7–3</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>7–3</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>7–3</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>7–3</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>7–3</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>8–2</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>8–2</td></tr>
+          </tbody></table>
+        </div>
+        <div>
+          <h2>Find us</h2>
+          <address class="big">2218 SE Alder St<br>Portland, OR</address>
+          <h2>Say something</h2>
+          <p>Catering goes to <a href="mailto:catering@pipandpour.example">catering@pipandpour.example</a>.<br>For everything else, find us on <a href="https://www.instagram.com/" data-demo="instagram">Instagram</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="dogs">
+      <div class="wrap">
+        <div><h2>Yes, bring the dog.</h2><p class="lead">About half our customers come with one. There’s a water bowl out, and somebody will want to say hello.</p></div>
+        <img src="assets/dog.webp" alt="A very long wiener dog in a spotted bandana, tongue out" width="630" height="270" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="assets/logo-mark.svg" alt="" width="45" height="44">Pip &amp; Pour</a>
+        <p>Coffee &amp; bakes. Portland, OR.</p>
+      </div>
+      <address>2218 SE Alder St<br>Portland, OR</address>
+      <p>Mon–Fri 7–3<br>Sat–Sun 8–2</p>
+      <p><a href="mailto:catering@pipandpour.example">catering@pipandpour.example</a><br><a href="https://www.instagram.com/" data-demo="instagram">Instagram</a></p>
+      <p class="concept">Concept project. Pip &amp; Pour is a fictional business.</p>
+    </div>
+  </footer>
+
+  <dialog id="demo" aria-labelledby="demo-title">
+    <h2 id="demo-title">This is where Square opens.</h2>
+    <p id="demo-text">Pip &amp; Pour is a concept project, so there’s no real order page to send you to. No coffee either. Sorry.</p>
+    <form method="dialog"><button class="btn btn-fill"><span>Back to the café</span></button></form>
+  </dialog>
+</body>
+</html>
